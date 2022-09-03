@@ -1,6 +1,6 @@
 # Home
 
-These Wiki pages are for a recording summarizing what I've learned and improved each week.
+These Wiki pages are for summarizing what I've learned and improved each week.
 
 ## Summary of each week.
 * [[Week 1]]

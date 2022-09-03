@@ -1,10 +1,12 @@
 # Summary of Week 1
 
-### For study task.
-***
+### Study.
 To be added.
 
-### For programming task.
 ***
+
+### Programming.
 To be added.
+
+
 

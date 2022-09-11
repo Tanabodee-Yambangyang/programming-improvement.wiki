@@ -18,8 +18,8 @@ Summary of chapter 1, OOP in Python – Introduction of the book Object Oriented
        <br> - It offers a good framework for code libraries
        <br> - Imparts code reusability
 
-- **POP** based programming is based on the concepts of functions/procedure/routines. 
-  <br>**OOP** divide problem into a number of objects and then build the data and functions around these objects.
+- **Procedural Oriented Programming(POP)** based programming is based on the concepts of functions/procedure/routines. 
+  <br>**Object Oriented Programming(OOP)** divide problem into a number of objects and then build the data and functions around these objects.
 
 
 ## Programming.

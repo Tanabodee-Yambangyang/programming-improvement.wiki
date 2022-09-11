@@ -23,6 +23,7 @@ Summary of chapter 1, OOP in Python – Introduction of the book Object Oriented
 
 
 ## Programming.
+Summary of chapter 1, OOP in Python – Introduction, on programming exercises section.
 
 ### Modules vs. Classes and Objects
 

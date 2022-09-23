@@ -26,4 +26,4 @@ Summary of [Inheritance and Composition: A Python OOP Guide](https://realpython.
 ## Programming.
 Summary of Python Object-Oriented Programming (OOP) Exercise: Classes and Objects Exercises.
 
-to be added.
+In Python Object-Oriented Programming (OOP) Exercise: Classes and Objects Exercises. Vehicle is a super class of both Bus and Car classes. Both bus and car classes inherited all attributes and methods from Vehicle class. But both Bus and Car has their own uniqueness for example the default values of capacity attribute is different in each classes, in Bus class the default value of capacity is 50 while in Car class the default value of capacity is 4. Also the fare method in Bus class is deference from others. 
